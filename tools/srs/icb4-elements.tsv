@@ -1,0 +1,51 @@
+# ICB4 competence elements (project domain) — data source for scaffold.groovy
+#
+# Format (tab separated):  area <TAB> number <TAB> name_de <TAB> name_en
+#
+# IMPORTANT — check these against your own ICB4 edition:
+#   * The German names are a translation, NOT a quotation. The pma edition
+#     (Austria) and the GPM edition (Germany) word some of them differently.
+#     Correct them here — changing one line is enough.
+#   * The generic ICB4 standard lists 14 Practice elements. The project domain
+#     uses 13; "Select and balance" applies only to programme/portfolio
+#     management and is deliberately absent here.
+#   * Lines starting with '#' and blank lines are ignored.
+#
+# After a change, simply rerun:
+#     groovy tools/srs/scaffold.groovy
+# Existing files are NEVER overwritten.
+#
+# The German names drive the generated file names (umlauts transliterated:
+# ä -> ae). Editing a name means the next run creates a NEW file rather than
+# renaming the old one.
+
+perspective	4.3.1	Strategie	Strategy
+perspective	4.3.2	Governance, Strukturen und Prozesse	Governance, structures and processes
+perspective	4.3.3	Compliance, Standards und Regularien	Compliance, standards and regulations
+perspective	4.3.4	Informelle Macht und Interessen	Informal power and interest
+perspective	4.3.5	Kultur und Werte	Culture and values
+
+people	4.4.1	Selbstreflexion und Selbstmanagement	Self-reflection and self-management
+people	4.4.2	Persönliche Integrität und Verlässlichkeit	Personal integrity and reliability
+people	4.4.3	Persönliche Kommunikation	Personal communication
+people	4.4.4	Beziehungen und Engagement	Relations and engagement
+people	4.4.5	Führung	Leadership
+people	4.4.6	Teamarbeit	Teamwork
+people	4.4.7	Konflikte und Krisen	Conflict and crisis
+people	4.4.8	Vielseitigkeit	Resourcefulness
+people	4.4.9	Verhandlungen	Negotiation
+people	4.4.10	Ergebnisorientierung	Results orientation
+
+practice	4.5.1	Projektdesign	Project design
+practice	4.5.2	Anforderungen und Ziele	Requirements and objectives
+practice	4.5.3	Leistungsumfang	Scope
+practice	4.5.4	Ablauf und Termine	Time
+practice	4.5.5	Organisation und Information	Organisation and information
+practice	4.5.6	Qualität	Quality
+practice	4.5.7	Kosten und Finanzierung	Finance
+practice	4.5.8	Ressourcen	Resources
+practice	4.5.9	Beschaffung	Procurement
+practice	4.5.10	Planung und Steuerung	Plan and control
+practice	4.5.11	Chancen und Risiken	Risk and opportunity
+practice	4.5.12	Stakeholder	Stakeholders
+practice	4.5.13	Change und Transformation	Change and transformation

@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+#
+# srs — wrapper around tools/srs/srs.groovy
+#
+# Purpose: Groovy does NOT put the running script's directory on the classpath.
+# Without "-cp tools/srs", srs.groovy cannot find its sibling classes (Card,
+# CardState, MarkdownCardParser, Sm2Scheduler, ScheduleStore, ReviewSession) and
+# fails with "No such property".
+#
+# This wrapper sets the classpath and works from any directory, because it
+# resolves paths relative to its own location.
+#
+# Usage:  ./srs review
+#         ./srs list notizen/4.5-practice
+#
+set -euo pipefail
+
+# Directory of this script (works even when invoked through a symlink).
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+exec groovy -cp "$ROOT/tools/srs" "$ROOT/tools/srs/srs.groovy" "$@"

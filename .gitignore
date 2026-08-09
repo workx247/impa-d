@@ -1,0 +1,19 @@
+# Compiled Groovy/Java classes (only appear if you use groovyc)
+*.class
+
+# Temp file from the atomic save. It exists for a fraction of a second; if it
+# lingers, a save was interrupted.
+.srs/*.tmp
+
+# DELIBERATELY NOT ignored: .srs/schedule.json
+# That is your learning progress. It belongs in the repo so it survives a change
+# of machine and so you can see how it developed over time.
+# The price: a diff in that file after every study session.
+
+# Editor / OS noise
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*~
+lib/

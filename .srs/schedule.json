@@ -1,0 +1,41 @@
+{
+    "version": 1,
+    "cards": {
+        "2197030d6798": {
+            "due": "2026-08-10",
+            "intervalDays": 1,
+            "repetitions": 1,
+            "easeFactor": 2.5,
+            "lapses": 0,
+            "lastReviewed": "2026-08-09",
+            "question": "Wie wird im agilen Vorgehen mit Terminen umgegangen?"
+        },
+        "2ef29fde9666": {
+            "due": "2026-08-10",
+            "intervalDays": 1,
+            "repetitions": 1,
+            "easeFactor": 2.5,
+            "lapses": 0,
+            "lastReviewed": "2026-08-09",
+            "question": "Was ist ein Meilenstein?"
+        },
+        "537bbee95ea1": {
+            "due": "2026-08-10",
+            "intervalDays": 1,
+            "repetitions": 0,
+            "easeFactor": 2.18,
+            "lapses": 1,
+            "lastReviewed": "2026-08-09",
+            "question": "Was bedeuten Lead und Lag?"
+        },
+        "d9b09181a67d": {
+            "due": "2026-08-10",
+            "intervalDays": 1,
+            "repetitions": 1,
+            "easeFactor": 2.5,
+            "lapses": 0,
+            "lastReviewed": "2026-08-09",
+            "question": "Was ist eine Baseline im Terminmanagement?"
+        }
+    }
+}
