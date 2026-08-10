@@ -19,7 +19,7 @@ import java.security.MessageDigest
  * templates. HTML comments are therefore stripped before parsing. This is
  * exactly the kind of bug you only find by testing against real data.
  */
-class MarkdownCardParser {
+class MarkdownCardParser { // zxcv
 
     /*
      * Collects problems (e.g. a "Q:" with no "A:") for the `doctor` command.
